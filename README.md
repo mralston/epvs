@@ -4,6 +4,12 @@
 
 Library for working with the Certi-fi EPVS API.
 
+## Requirements
+
+PHP 8.2 or later and Laravel 12 or 13. The package uses the framework's events, queues, broadcasting,
+console and routing, so it requires `laravel/framework` rather than individual `illuminate/*`
+components.
+
 ## Config
 
 You may publish the config file as follows:
